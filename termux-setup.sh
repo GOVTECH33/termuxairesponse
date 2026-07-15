@@ -6,7 +6,9 @@ echo "======================================"
 echo "[1/4] Updating Termux packages..."
 pkg update -y && pkg upgrade -y
 
-echo "[2/4] Installing Node.js and Chromium..."
+echo "[2/4] Installing Repositories, Node.js and Chromium..."
+pkg install tur-repo x11-repo -y
+pkg update -y
 pkg install nodejs chromium -y
 
 echo "[3/4] Installing project dependencies..."
