@@ -29,9 +29,9 @@ async function startDebugChrome(port = CHROME_DEBUG_PORT) {
     return { success: true, reason: 'Browser already open and listening on debug port.' };
   }
 
-  const termuxChromium = '/data/data/com.termux/files/usr/bin/chromium-browser';
+  const termuxChromium = '/usr/bin/chromium-browser';
   if (!fs.existsSync(termuxChromium)) {
-    console.warn(`[Warning] Termux Chromium not found at ${termuxChromium}. Make sure to install it via 'pkg install chromium'.`);
+    console.warn(`[Warning] Chromium not found at ${termuxChromium}.`);
   }
 
   const args = [
